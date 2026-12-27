@@ -1,0 +1,8 @@
+config.env
+vm/n8n/.env
+vm/n8n/local-files/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.DS_Store
